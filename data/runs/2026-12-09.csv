@@ -1,0 +1,637 @@
+# parquet_sha256=a411772ed2883b2b07188702e3c0c0b7ad0606162068f3bf3661aaaa9ef5ad5a
+ticker,bucket,name,sector,last_close,avg_dollar_vol,range_value,range_triggers,ret_5d_value,ret_5d_triggers,max_daily_value,max_daily_triggers,last_session_date
+ADI,A,"Analog Devices, Inc. - Common Stock",,345.51,2135440938.83,34.15,True,20.38,True,15.80,True,2026-12-09
+ADP,A,"Automatic Data Processing, Inc. - Common Stock",,321.89,702489572.05,16.84,True,6.68,False,4.85,False,2026-12-09
+AGX,A,"Argan, Inc. Common Stock",,315.47,88103298.02,32.40,True,0.69,False,13.11,False,2026-12-09
+AIZ,A,"Assurant, Inc. Common Stock",,313.22,125732351.13,15.68,True,1.04,False,3.79,False,2026-12-09
+AMAT,A,"Applied Materials, Inc. - Common Stock",,325.98,2918132360.95,46.09,True,18.10,True,22.48,True,2026-12-09
+AMD,A,"Advanced Micro Devices, Inc. - Common Stock",,437.85,18997227617.64,78.10,True,52.58,True,39.29,True,2026-12-09
+AMG,A,"Affiliated Managers Group, Inc. Common Stock",,413.65,119326842.67,38.51,True,12.34,False,8.68,False,2026-12-09
+AMP,A,"Ameriprise Financial, Inc. Common Stock",,490.10,276917858.09,21.08,True,8.95,False,4.71,False,2026-12-09
+APD,A,"Air Products and Chemicals, Inc. Common Stock",,309.02,315742786.72,18.65,True,14.61,False,5.15,False,2026-12-09
+APP,A,Applovin Corporation - Class A Common Stock,,437.00,2186004084.93,66.53,True,36.17,True,44.34,True,2026-12-09
+AVGO,A,Broadcom Inc. - Common Stock,,316.37,9707166040.60,44.92,True,27.71,True,26.90,True,2026-12-09
+AXON,A,"Axon Enterprise, Inc. - Common Stock",,409.90,586374011.58,73.68,True,49.34,True,16.95,True,2026-12-09
+AYI,A,Acuity Inc. Common Stock,,328.26,82051098.32,17.55,True,5.17,False,8.08,False,2026-12-09
+BAP,A,Credicorp Ltd. Common Stock,,364.32,132289429.09,22.94,True,13.08,False,12.10,False,2026-12-09
+BH,A,Biglari Holdings Inc. Class B Common Stock,,394.47,23737550.19,50.40,True,9.49,False,23.36,True,2026-12-09
+BIIB,A,Biogen Inc. - Common Stock,,302.15,369283987.66,39.84,True,6.10,False,6.71,False,2026-12-09
+BRKRP,A,"Bruker Corporation - 6.375% Mandatory Convertible Preferred Stock, Series A",,417.05,6649044.91,37.95,True,27.75,True,12.72,False,2026-12-09
+CACC,A,Credit Acceptance Corporation - Common Stock,,474.46,55794259.94,35.81,True,5.94,False,14.21,False,2026-12-09
+CACI,A,"CACI International, Inc. Class A Common Stock",,733.33,138632120.34,63.52,True,28.02,True,16.65,True,2026-12-09
+CASY,A,"Caseys General Stores, Inc. - Common Stock",,737.91,306123675.36,68.60,True,27.32,True,17.41,True,2026-12-09
+CAT,A,"Caterpillar, Inc. Common Stock",,574.87,2265453132.92,52.15,True,21.24,True,22.75,True,2026-12-09
+CBOE,A,"Cboe Global Markets, Inc. Common Stock",,383.82,404032854.55,26.36,True,14.09,False,12.27,False,2026-12-09
+CDNS,A,"Cadence Design Systems, Inc. - Common Stock",,311.87,690790757.72,34.28,True,5.67,False,16.86,True,2026-12-09
+CHE,A,Chemed Corp,,525.16,90997159.63,42.80,True,15.24,True,24.95,True,2026-12-09
+CMI,A,Cummins Inc. Common Stock,,441.97,753110787.84,38.21,True,14.54,False,12.94,False,2026-12-09
+COR,A,"Cencora, Inc. Common Stock",,359.64,482812153.21,21.34,True,7.44,False,6.61,False,2026-12-09
+CPAY,A,"Corpay, Inc. Common Stock",,460.93,236358158.42,23.95,True,2.62,False,2.28,False,2026-12-09
+CRL,A,"Charles River Laboratories International, Inc. Common Stock",,341.34,358974410.62,34.42,True,18.20,True,19.49,True,2026-12-09
+CRS,A,Carpenter Technology Corporation Common Stock,,313.25,320850182.89,35.34,True,8.64,False,20.45,True,2026-12-09
+CSL,A,Carlisle Companies Incorporated Common Stock,,410.93,147562793.46,26.87,True,9.54,False,7.06,False,2026-12-09
+CVCO,A,"Cavco Industries, Inc. - Common Stock",,689.74,75755758.71,46.75,True,1.64,False,16.80,True,2026-12-09
+CW,A,Curtiss-Wright Corporation Common Stock,,480.88,157175141.49,26.66,True,0.97,False,10.77,False,2026-12-09
+DDS,A,"Dillard's, Inc. Common Stock",,526.61,93163590.04,88.90,True,40.90,True,71.87,True,2026-12-09
+DE,A,Deere & Company Common Stock,,663.88,858725302.60,35.76,True,1.91,False,11.19,False,2026-12-09
+DELL,A,Dell Technologies Inc. Class C Common Stock ,,354.01,3200722265.51,68.61,True,22.17,True,21.03,True,2026-12-09
+DJCO,A,Daily Journal Corp. (S.C.) - Common Stock,,513.09,22370699.22,28.79,True,6.87,False,14.53,False,2026-12-09
+DPZ,A,Domino's Pizza Inc - Common Stock,,369.92,224844904.67,25.72,True,13.46,False,6.61,False,2026-12-09
+EG,A,"Everest Group, Ltd. Common Stock",,412.79,196993783.13,15.27,True,4.36,False,1.72,False,2026-12-09
+ELV,A,"Elevance Health, Inc. Common Stock",,387.73,601403563.53,17.77,True,0.26,False,4.71,False,2026-12-09
+EME,A,"EMCOR Group, Inc. Common Stock",,667.05,307222310.76,65.99,True,24.73,True,21.96,True,2026-12-09
+ESLT,A,Elbit Systems Ltd. - Ordinary Shares,,753.96,57805498.81,39.25,True,19.44,True,19.18,True,2026-12-09
+ETN,A,"Eaton Corporation, PLC Ordinary Shares",,336.56,1091102399.42,42.86,True,19.45,True,14.57,False,2026-12-09
+FDS,A,FactSet Research Systems Inc. Common Stock,,330.46,188400912.60,22.85,True,6.27,False,10.49,False,2026-12-09
+FDX,A,FedEx Corporation Common Stock,,307.16,438344593.53,24.45,True,17.75,True,15.13,True,2026-12-09
+FFIV,A,"F5, Inc. - Common Stock",,401.31,441605560.07,74.63,True,9.41,False,16.65,True,2026-12-09
+FICO,A,Fair Isaac Corporation Common Stock,,643.17,435379209.92,49.99,True,20.03,True,9.74,False,2026-12-09
+FN,A,Fabrinet Ordinary Shares,,336.56,400631225.86,80.52,True,24.35,True,37.78,True,2026-12-09
+GE,A,GE Aerospace Common Stock,,346.12,1412689858.10,22.40,True,6.58,False,11.41,False,2026-12-09
+GEV,A,GE Vernova Inc. Common Stock,,741.49,3320479651.98,153.55,True,99.90,True,56.22,True,2026-12-09
+HCA,A,"HCA Healthcare, Inc. Common Stock",,476.05,658735293.37,27.58,True,14.12,False,9.23,False,2026-12-09
+HD,A,"Home Depot, Inc. (The) Common Stock",,350.62,1718904859.60,17.61,True,4.25,False,4.59,False,2026-12-09
+HEI,A,Heico Corporation Common Stock,,359.56,147357617.02,24.62,True,7.15,False,12.98,False,2026-12-09
+HUBB,A,Hubbell Inc Common Stock,,442.48,264559204.38,28.29,True,12.44,False,12.07,False,2026-12-09
+HUM,A,Humana Inc. Common Stock,,424.00,683417509.55,27.55,True,7.75,False,6.51,False,2026-12-09
+IDXX,A,"IDEXX Laboratories, Inc. - Common Stock",,719.47,435295321.62,29.84,True,7.43,False,8.98,False,2026-12-09
+ISRG,A,"Intuitive Surgical, Inc. - Common Stock",,412.63,1009366651.55,25.63,True,6.37,False,10.54,False,2026-12-09
+JLL,A,Jones Lang LaSalle Incorporated Common Stock,,378.87,182963657.61,22.23,True,16.56,True,6.65,False,2026-12-09
+JPM,A,JP Morgan Chase & Co. Common Stock,,312.69,2333988538.62,17.13,True,8.22,False,3.25,False,2026-12-09
+KEYS,A,Keysight Technologies Inc. Common Stock,,300.67,480176071.31,31.09,True,2.36,False,11.29,False,2026-12-09
+KNSL,A,"Kinsale Capital Group, Inc. Common Stock",,407.00,90919958.53,18.86,True,0.26,False,5.34,False,2026-12-09
+KRYS,A,"Krystal Biotech, Inc. - Common Stock",,360.80,90915620.65,17.06,True,2.82,False,6.25,False,2026-12-09
+LFUS,A,"Littelfuse, Inc. - Common Stock",,385.93,99737775.50,41.48,True,18.42,True,13.18,False,2026-12-09
+LGND,A,Ligand Pharmaceuticals Incorporated - Common Stock,,301.00,67740667.53,33.66,True,8.14,False,6.51,False,2026-12-09
+LII,A,"Lennox International, Inc. Common Stock",,369.34,294110870.78,29.74,True,6.19,False,7.49,False,2026-12-09
+LIN,A,Linde plc - Ordinary Shares,,519.96,1152816059.16,18.48,True,8.18,False,6.76,False,2026-12-09
+LITE,A,Lumentum Holdings Inc. - Common Stock,,582.62,3478881038.51,111.13,True,30.02,True,34.77,True,2026-12-09
+LMT,A,Lockheed Martin Corporation Common Stock,,621.81,784756223.77,21.76,True,3.53,False,8.87,False,2026-12-09
+MA,A,Mastercard Incorporated Common Stock,,676.70,2010904252.10,25.00,True,9.87,False,6.49,False,2026-12-09
+MCO,A,Moody's Corporation Common Stock,,498.46,401027643.94,33.08,True,14.19,False,7.30,False,2026-12-09
+MDGL,A,"Madrigal Pharmaceuticals, Inc. - Common Stock",,468.16,227694775.21,50.02,True,15.27,True,32.81,True,2026-12-09
+MEDP,A,"Medpace Holdings, Inc. - Common Stock",,622.81,155707253.62,21.38,True,5.39,False,10.17,False,2026-12-09
+META,A,"Meta Platforms, Inc. - Class A Common Stock",,651.17,10923647609.43,46.85,True,23.66,True,24.90,True,2026-12-09
+MLM,A,"Martin Marietta Materials, Inc. Common Stock",,554.17,481543776.62,41.81,True,6.97,False,19.33,True,2026-12-09
+MPC,A,Marathon Petroleum Corporation Common Stock,,365.90,941202758.49,22.75,True,9.88,False,8.22,False,2026-12-09
+MSCI,A,MSCI Inc. Common Stock,,662.56,357284853.56,22.03,True,6.35,False,5.60,False,2026-12-09
+MSFT,A,Microsoft Corporation - Common Stock,,457.89,14785698788.75,31.70,True,9.22,False,18.99,True,2026-12-09
+MSGK,A,MSG Knickerbockers Corp. Class A Common Stock,,333.84,88364870.23,18.44,True,13.68,False,6.11,False,2026-12-09
+MSI,A,"Motorola Solutions, Inc. Common Stock",,550.51,654869144.48,27.45,True,15.16,True,12.24,False,2026-12-09
+MU,A,"Micron Technology, Inc. - Common Stock",,739.08,26325644359.87,120.92,True,22.02,True,73.93,True,2026-12-09
+MUSA,A,Murphy USA Inc. Common Stock,,501.33,144551017.74,33.14,True,1.06,False,9.00,False,2026-12-09
+NET,A,"Cloudflare, Inc. Class A Common Stock",,349.60,1427672840.65,41.98,True,24.05,True,26.40,True,2026-12-09
+NEU,A,NewMarket Corp Common Stock,,703.62,97660382.24,28.24,True,11.22,False,12.50,False,2026-12-09
+NFEGP,A,New Fortress Energy Inc. - Series A Mandatorily Convertible Preferred Stock,,339.50,3896264.87,55.00,True,10.50,False,10.50,False,2026-12-09
+NOC,A,Northrop Grumman Corporation Common Stock,,572.13,449043736.36,28.43,True,13.50,False,11.71,False,2026-12-09
+NSC,A,Norfolk Southern Corporation Common Stock,,329.77,373992463.89,18.91,True,8.43,False,5.25,False,2026-12-09
+NVMI,A,Nova Ltd. - Ordinary Shares,,307.43,91844957.18,49.99,True,34.32,True,15.67,True,2026-12-09
+ONC,A,BeOne Medicines Ltd. - American Depositary Shares,,449.35,161833573.65,26.04,True,10.44,False,12.20,False,2026-12-09
+PANW,A,"Palo Alto Networks, Inc. - Common Stock",,455.87,3219298885.13,36.33,True,6.04,False,15.97,True,2026-12-09
+PRAX,A,"Praxis Precision Medicines, Inc. - Common Stock",,373.58,191492916.02,44.60,True,13.54,False,21.89,True,2026-12-09
+PWR,A,"Quanta Services, Inc. Common Stock",,640.31,1005864672.33,87.06,True,39.97,True,32.16,True,2026-12-09
+RACE,A,Ferrari N.V. Common Shares,,413.25,193941134.37,21.08,True,13.10,False,6.19,False,2026-12-09
+RBC,A,RBC Bearings Incorporated Common Stock,,506.22,139667858.85,37.14,True,16.63,True,15.00,True,2026-12-09
+RCL,A,Royal Caribbean Cruises Ltd. Common Stock,,336.33,573888531.55,16.25,True,3.23,False,6.45,False,2026-12-09
+RL,A,Ralph Lauren Corporation Common Stock,,391.92,249602654.90,25.38,True,12.64,False,12.18,False,2026-12-09
+RNR,A,RenaissanceRe Holdings Ltd. Common Stock,,329.59,145937109.68,16.20,True,3.32,False,3.14,False,2026-12-09
+ROK,A,"Rockwell Automation, Inc. Common Stock",,399.31,423055953.10,20.98,True,7.62,False,11.80,False,2026-12-09
+ROP,A,"Roper Technologies, Inc. - Common Stock",,483.73,434770505.70,33.16,True,1.77,False,7.07,False,2026-12-09
+RS,A,"Reliance, Inc. Common Stock",,408.39,137173617.47,27.28,True,11.13,False,12.47,False,2026-12-09
+SAIA,A,"Saia, Inc. - Common Stock",,332.68,128058484.89,39.03,True,24.03,True,20.27,True,2026-12-09
+SHW,A,Sherwin-Williams Company (The) Common Stock,,359.14,724282539.60,16.17,True,1.38,False,5.53,False,2026-12-09
+SNA,A,Snap-On Incorporated Common Stock,,354.74,150629517.57,16.28,True,2.98,False,3.70,False,2026-12-09
+SNPS,A,"Synopsys, Inc. - Common Stock",,457.33,836547249.34,75.41,True,31.38,True,37.52,True,2026-12-09
+SPGI,A,S&P Global Inc. Common Stock,,474.97,665473843.82,25.82,True,13.90,False,8.09,False,2026-12-09
+SPOT,A,Spotify Technology S.A. Ordinary Shares,,648.36,863610790.23,41.01,True,18.47,True,9.08,False,2026-12-09
+STX,A,Seagate Technology Holdings PLC - Ordinary Shares (Ireland),,537.92,2778536367.41,104.95,True,43.77,True,38.57,True,2026-12-09
+SYK,A,Stryker Corporation Common Stock,,305.85,956417723.06,19.92,True,7.80,False,8.15,False,2026-12-09
+TDY,A,Teledyne Technologies Incorporated Common Stock,,663.48,211531614.42,42.63,True,20.30,True,24.19,True,2026-12-09
+TLN,A,Talen Energy Corporation - Common Stock,,378.56,379739462.19,38.83,True,19.71,True,17.49,True,2026-12-09
+TMO,A,Thermo Fisher Scientific Inc Common Stock,,696.40,1311530352.03,28.88,True,1.89,False,17.75,True,2026-12-09
+TRV,A,"The Travelers Companies, Inc. Common Stock",,406.16,581051136.21,15.44,True,3.98,False,5.54,False,2026-12-09
+TSLA,A,"Tesla, Inc.  - Common Stock",,349.02,13972312034.60,82.32,True,75.74,True,42.53,True,2026-12-09
+TSM,A,Taiwan Semiconductor Manufacturing Company Ltd.,,341.43,6330138632.38,49.57,True,34.62,True,17.64,True,2026-12-09
+TT,A,Trane Technologies plc,,413.26,677851567.83,36.02,True,20.26,True,16.64,True,2026-12-09
+TYL,A,"Tyler Technologies, Inc. Common Stock",,422.38,310343695.55,31.53,True,4.38,False,8.19,False,2026-12-09
+UFPT,A,"UFP Technologies, Inc. - Common Stock",,311.44,29176223.86,28.22,True,14.41,False,10.71,False,2026-12-09
+UI,A,Ubiquiti Inc. Common Stock,,750.41,59311154.05,41.72,True,0.55,False,20.38,True,2026-12-09
+ULTA,A,"Ulta Beauty, Inc. - Common Stock",,657.96,341983734.55,52.48,True,21.51,True,37.44,True,2026-12-09
+UTHR,A,United Therapeutics Corporation - Common Stock,,554.61,271731797.60,33.12,True,10.14,False,21.97,True,2026-12-09
+V,A,Visa Inc.,,439.72,2935941762.37,18.12,True,9.39,False,3.91,False,2026-12-09
+VLO,A,Valero Energy Corporation Common Stock,,347.56,1038704964.39,21.19,True,9.30,False,5.45,False,2026-12-09
+VMI,A,"Valmont Industries, Inc. Common Stock",,419.92,86941375.36,37.15,True,22.43,True,18.01,True,2026-12-09
+VRSN,A,"VeriSign, Inc. - Common Stock",,327.25,346196878.99,19.74,True,0.66,False,11.01,False,2026-12-09
+VRTX,A,Vertex Pharmaceuticals Incorporated - Common Stock,,541.07,842259850.72,22.30,True,8.32,False,14.59,False,2026-12-09
+WAT,A,Waters Corporation Common Stock,,475.31,460529675.68,23.65,True,8.84,False,4.88,False,2026-12-09
+WCC,A,"WESCO International, Inc. Common Stock",,321.44,224888991.86,39.69,True,12.82,False,14.06,False,2026-12-09
+WDC,A,Western Digital Corporation - Common Stock,,315.12,2238971725.94,51.92,True,14.66,False,16.81,True,2026-12-09
+WSO,A,"Watsco, Inc. Common Stock",,314.32,208220560.92,22.80,True,3.01,False,5.78,False,2026-12-09
+WST,A,"West Pharmaceutical Services, Inc. Common Stock",,360.39,329275613.54,19.42,True,5.38,False,13.95,False,2026-12-09
+WTS,A,"Watts Water Technologies, Inc. Class A Common Stock",,364.42,95728910.40,18.68,True,8.26,False,9.29,False,2026-12-09
+WWD,A,"Woodward, Inc. - Common Stock",,368.72,280275181.03,23.99,True,3.53,False,11.71,False,2026-12-09
+ZBRA,A,Zebra Technologies Corporation - Class A Common Stock,,323.63,214850703.24,21.79,True,5.26,False,6.32,False,2026-12-09
+ABAT,B,American Battery Technology Company - Common Stock,,0.88,4042334.04,0.28,True,0.10,False,0.08,False,2026-12-09
+ABEO,B,Abeona Therapeutics Inc. - Common Stock,,2.49,5745597.70,0.20,True,0.07,False,0.09,False,2026-12-09
+ABTC,B,American Bitcoin Corp. - Class A Common Stock,,5.51,8109430.45,0.27,True,0.10,False,0.12,False,2026-12-09
+ABTS,B,Abits Group Inc - Ordinary Shares,,1.10,2020758.60,2.65,True,0.44,True,0.27,True,2026-12-09
+ACCV,B,Accelevation Holdings Corp. - Class A ordinary shares,,11.12,16015930.78,0.32,True,0.13,False,0.12,False,2026-12-09
+ACDC,B,ProFrac Holding Corp. - Class A Common Stock,,3.45,7034345.67,0.20,True,0.09,False,0.07,False,2026-12-09
+ACHR,B,Archer Aviation Inc. Class A Common Stock,,3.21,96739461.13,0.20,True,0.10,False,0.06,False,2026-12-09
+ACRS,B,"Aclaris Therapeutics, Inc. - Common Stock",,3.78,8636954.42,0.21,True,0.09,False,0.06,False,2026-12-09
+ADAG,B,"Adagene Inc. - ADS, each representing 1.25 ordinary shares",,1.44,1079109.93,0.43,True,0.15,False,0.11,False,2026-12-09
+ADCT,B,ADC Therapeutics SA Common Shares,,1.64,1688649.83,0.21,True,0.05,False,0.08,False,2026-12-09
+ADIG,B,ADI Global Distribution Inc. Common Stock,,9.40,14013868.80,0.21,True,0.06,False,0.08,False,2026-12-09
+ADRX,B,"ADARx Pharmaceuticals, Inc. - Common stock",,14.22,7360244.28,0.22,True,0.10,False,0.13,False,2026-12-09
+AEHL,B,Antelope Enterprise Holdings Limited - Class A Ordinary Shares,,9.72,24137497.59,0.46,True,0.09,False,0.09,False,2026-12-09
+AEVA,B,"Aeva Technologies, Inc. - Common Stock",,9.89,17947822.47,0.32,True,0.19,False,0.12,False,2026-12-09
+AGCC,B,Agencia Comercial Spirits Ltd - Class A Ordinary Share,,9.75,1317656.36,0.21,True,0.07,False,0.10,False,2026-12-09
+AGLT,B,"Agility Robotics, Inc. - Ordinary Shares",,9.72,27878955.59,0.23,True,0.11,False,0.10,False,2026-12-09
+AGMB,B,AgomAb Therapeutics NV - ADRs representing one common share.,,5.54,2026172.43,0.42,True,0.21,True,0.14,False,2026-12-09
+AGPU,B,Axe Compute Inc. - Common Stock,,5.01,1647757.60,0.45,True,0.21,True,0.13,False,2026-12-09
+AI,B,"C3.ai, Inc. Class A Common Stock",,5.65,55013556.96,0.62,True,0.21,True,0.09,False,2026-12-09
+AIBZ,B,Bitzero Holdings Inc. - Common Shares,,2.28,1694574.68,0.35,True,0.09,False,0.10,False,2026-12-09
+AIOK,B,AI OKTO CORP. - Common Stock,,4.37,40949713.18,0.35,True,0.17,False,0.12,False,2026-12-09
+AIP,B,"Arteris, Inc.  - Common Stock",,18.65,12701795.28,0.27,True,0.08,False,0.11,False,2026-12-09
+AIRJ,B,AirJoule Technologies Corporation - Class A Common Stock,,1.49,2421863.04,0.38,True,0.13,False,0.13,False,2026-12-09
+AIRS,B,"AirSculpt Technologies, Inc. - Common Stock",,0.94,1439176.73,0.35,True,0.12,False,0.13,False,2026-12-09
+ALEC,B,"Alector, Inc. - Common Stock",,3.11,6129730.38,0.22,True,0.05,False,0.09,False,2026-12-09
+ALGS,B,"Aligos Therapeutics, Inc. - Common stock",,1.88,2959776.74,0.29,True,0.04,False,0.07,False,2026-12-09
+ALM,B,Almonty Industries Inc. - Common Shares,,7.74,47125037.06,0.24,True,0.05,False,0.10,False,2026-12-09
+ALMS,B,Alumis Inc. - Common Stock,,4.17,9608288.28,0.27,True,0.14,False,0.12,False,2026-12-09
+ALMU,B,"Aeluma, Inc. - Common Stock",,5.35,4043883.01,0.32,True,0.18,False,0.15,False,2026-12-09
+ALOY,B,REalloys Inc. - Common Stock,,3.91,10460179.98,0.38,True,0.17,False,0.09,False,2026-12-09
+ALT,B,"Altimmune, Inc. - Common Stock",,1.44,7210053.51,0.35,True,0.21,True,0.09,False,2026-12-09
+ALTG,B,Alta Equipment Group Inc. Class A Common Stock,,7.17,2846530.06,0.24,True,0.03,False,0.08,False,2026-12-09
+ALVO,B,Alvotech - Ordinary Shares,,3.49,6839332.59,0.41,True,0.01,False,0.19,False,2026-12-09
+ALXO,B,ALX Oncology Holdings Inc. - Common Stock,,1.31,1599298.31,0.29,True,0.12,False,0.06,False,2026-12-09
+AMBR,B,Amber International Holding Limited - American Depositary Shares,,0.79,2275022.37,0.64,True,0.16,False,0.08,False,2026-12-09
+AMC,B,"AMC Entertainment Holdings, Inc. Class A Common Stock",,3.57,72395571.82,0.24,True,0.17,False,0.09,False,2026-12-09
+AMIX,B,"Autonomix Medical, Inc. - Common Stock",,1.08,4685686.61,0.23,True,0.09,False,0.09,False,2026-12-09
+AMTX,B,"Aemetis, Inc - Common Stock",,0.84,2245411.03,0.35,True,0.08,False,0.07,False,2026-12-09
+ANL,B,Adlai Nortye Group Ltd. - American Depositary Shares,,10.59,2584671.42,0.24,True,0.08,False,0.08,False,2026-12-09
+ANNX,B,"Annexon, Inc. - common stock",,2.45,15346521.13,0.63,True,0.30,True,0.31,True,2026-12-09
+ANTX,B,"AN2 Therapeutics, Inc. - Common Stock",,5.60,1791802.07,0.32,True,0.11,False,0.08,False,2026-12-09
+ANVS,B,"Annovis Bio, Inc. Common Stock",,1.71,4193574.27,0.58,True,0.26,True,0.18,False,2026-12-09
+AOUT,B,"American Outdoor Brands, Inc. - Common Stock",,17.99,3658865.16,0.20,True,0.13,False,0.06,False,2026-12-09
+APLD,B,Applied Digital Corporation - Common Stock,,13.05,434298970.83,0.37,True,0.19,False,0.10,False,2026-12-09
+APMD,B,"Apnimed, Inc. - Common Stock",,18.35,6378069.13,0.26,True,0.07,False,0.10,False,2026-12-09
+ARDX,B,"Ardelyx, Inc. - Common Stock",,3.10,16279071.34,0.26,True,0.16,False,0.07,False,2026-12-09
+ARQQ,B,Arqit Quantum Inc. - Ordinary Shares,,18.08,20160698.61,0.77,True,0.31,True,0.13,False,2026-12-09
+ARVN,B,"Arvinas, Inc. - Common Stock",,7.34,7912634.15,0.21,True,0.07,False,0.14,False,2026-12-09
+ASPE,B,"Aspen Neuroscience, Inc. - Common Stock",,15.14,4200945.18,0.31,True,0.16,False,0.15,False,2026-12-09
+ASPI,B,ASP Isotopes Inc. - Common Stock,,2.80,11259993.22,0.52,True,0.15,False,0.15,False,2026-12-09
+ASPN,B,"Aspen Aerogels, Inc. Common Stock",,4.48,7716445.23,0.38,True,0.19,False,0.09,False,2026-12-09
+ASST,B,"Strive, Inc. - Class A Common Stock",,10.52,149420885.23,0.41,True,0.10,False,0.12,False,2026-12-09
+ASYS,B,"Amtech Systems, Inc. - Common Stock",,11.34,3045753.40,0.21,True,0.14,False,0.07,False,2026-12-09
+ATOM,B,Atomera Incorporated - Common Stock,,2.11,1870561.11,0.35,True,0.19,False,0.13,False,2026-12-09
+AUTL,B,Autolus Therapeutics plc - American Depositary Shares,,0.90,3633446.55,0.27,True,0.14,False,0.08,False,2026-12-09
+AVBP,B,"ArriVent BioPharma, Inc. - Common Stock",,11.92,14623143.36,0.24,True,0.09,False,0.07,False,2026-12-09
+AVTX,B,"Avalo Therapeutics, Inc. - Common Stock",,7.33,13857035.12,0.25,True,0.10,False,0.07,False,2026-12-09
+AZ,B,A2Z Cust2Mate Solutions Corp. - Common Shares,,5.66,2524231.51,0.27,True,0.16,False,0.10,False,2026-12-09
+BBAI,B,"BigBear.ai, Inc. Common Stock",,1.80,44122660.80,0.26,True,0.11,False,0.07,False,2026-12-09
+BBNX,B,"Beta Bionics, Inc. - Common Stock",,18.61,19316870.94,0.30,True,0.09,False,0.08,False,2026-12-09
+BBOT,B,"BridgeBio Oncology Therapeutics, Inc. - Common Stock",,1.41,1768080.82,0.34,True,0.15,False,0.06,False,2026-12-09
+BBTX,B,"Bambusa Therapeutics, Inc. - Common stock",,17.21,4772114.27,0.28,True,0.12,False,0.06,False,2026-12-09
+BDSX,B,"Biodesix, Inc. - Common Stock",,8.67,2557362.04,0.21,True,0.12,False,0.10,False,2026-12-09
+BHR,B,Braemar Hotels & Resorts Inc. Common Stock,,1.88,1026650.20,0.21,True,0.01,False,0.09,False,2026-12-09
+BIAF,B,"bioAffinity Technologies, Inc. - Common Stock",,1.67,6102823.69,1.01,True,0.33,True,0.19,False,2026-12-09
+BIOA,B,"BioAge Labs, Inc. - Common Stock",,5.35,4297646.67,0.29,True,0.09,False,0.07,False,2026-12-09
+BKHA,B,Black Hawk Acquisition Corporation - Class A Ordinary Shares,,1.85,1166077.68,4.14,True,0.74,True,0.71,True,2026-11-20
+BKKT,B,"Bakkt, Inc. Class A Common Stock",,2.00,4458753.39,0.26,True,0.04,False,0.09,False,2026-12-09
+BKSY,B,BlackSky Technology Inc. Class A Common Stock,,16.81,21785199.63,0.22,True,0.04,False,0.08,False,2026-12-09
+BKV,B,BKV Corporation Common Stock,,11.51,35326413.23,0.68,True,0.37,True,0.36,True,2026-12-09
+BKYI,B,"BIO-key International, Inc. - Common Stock",,2.22,1964050.85,0.45,True,0.10,False,0.15,False,2026-12-09
+BLDP,B,"Ballard Power Systems, Inc. - Common Shares",,1.13,4260808.55,0.27,True,0.10,False,0.06,False,2026-12-09
+BLSM,B,"BlossomHill Therapeutics, Inc. - Common Stock",,10.94,3250627.72,0.68,True,0.32,True,0.20,True,2026-12-09
+BMM,B,Blue Moon Metals Inc. - Common Shares,,2.68,1941311.16,0.21,True,0.06,False,0.06,False,2026-12-09
+BMNR,B,"BitMine Immersion Technologies, Inc. Common Stock",,12.50,567391832.62,0.25,True,0.05,False,0.07,False,2026-12-09
+BNAI,B,Brand Engagement Network Inc. - Common Stock,,16.96,35230379.97,0.85,True,0.64,True,0.37,True,2026-12-09
+BNED,B,"Barnes & Noble Education, Inc Common Stock",,14.83,2203172.08,0.34,True,0.16,False,0.10,False,2026-12-09
+BNTC,B,Benitec Biopharma Inc. - Common Stock,,8.27,1572421.97,0.23,True,0.13,False,0.06,False,2026-12-09
+BOT,B,"RoboStrategy, Inc. - Common Stock",,19.63,7995001.14,0.30,True,0.15,False,0.15,False,2026-12-09
+BRAI,B,Braiin Limited - Common Stock,,1.22,11552375.75,0.21,True,0.12,False,0.05,False,2026-12-09
+BRUN,B,Boost Run Inc. - Class A Common Stock,,3.65,18413896.74,0.44,True,0.25,True,0.13,False,2026-12-09
+BTDR,B,Bitdeer Technologies Group - Ordinary Shares,,3.71,71873648.54,0.44,True,0.04,False,0.22,True,2026-12-09
+BTQ,B,BTQ Technologies Corp. - Common Stock,,2.17,9973596.77,0.76,True,0.25,True,0.14,False,2026-12-09
+BUUU,B,BUUU Group Limited - Class A Ordinary Share,,3.55,2065415.56,0.50,True,0.15,False,0.07,False,2026-12-09
+BW,B,"Babcock & Wilcox Enterprises, Inc. Common Stock",,4.23,23061641.07,0.38,True,0.15,False,0.10,False,2026-12-09
+BYAH,B,"Park Ha Biological Technology Co., Ltd. - Class A Ordinary Shares",,1.28,4040765.21,1.40,True,0.40,True,0.21,True,2026-12-09
+BYND,B,"Beyond Meat, Inc. - Common stock",,8.76,11130491.64,0.52,True,0.35,True,0.23,True,2026-12-09
+CABA,B,"Cabaletta Bio, Inc. - Common Stock",,1.01,5116534.22,0.29,True,0.12,False,0.08,False,2026-12-09
+CABO,B,"Cable One, Inc. Common Stock",,1.74,1875301.87,0.91,True,0.04,False,0.19,False,2026-12-09
+CADL,B,"Candel Therapeutics, Inc. - Common Stock",,2.45,13448623.58,0.32,True,0.18,False,0.09,False,2026-12-09
+CAL,B,"Caleres, Inc. Common Stock",,8.89,7483386.51,0.20,True,0.08,False,0.06,False,2026-12-09
+CAMP,B,CAMP4 Therapeutics Corporation - Common Stock,,4.72,1358716.28,0.22,True,0.01,False,0.01,False,2026-12-09
+CANG,B,Cango Inc. Class A Ordinary Shares,,1.15,1660122.82,0.70,True,0.08,False,0.06,False,2026-12-09
+CAPR,B,"Capricor Therapeutics, Inc. - Common Stock",,1.95,37472218.90,0.28,True,0.11,False,0.06,False,2026-12-09
+CCLD,B,"CareCloud, Inc. - Common Stock",,2.21,1514327.54,0.20,True,0.04,False,0.05,False,2026-12-09
+CCOI,B,"Cogent Communications Holdings, Inc. - Common Stock",,2.95,10350107.40,0.28,True,0.03,False,0.13,False,2026-12-09
+CD,B,Chaince Digital Holdings Inc. - American Ordinary Shares,,4.15,2452175.61,0.70,True,0.08,False,0.30,True,2026-12-09
+CDNL,B,Cardinal Infrastructure Group Inc. - Class A Common Stock,,5.73,16663605.02,0.25,True,0.02,False,0.16,False,2026-12-09
+CDXS,B,"Codexis, Inc. - Common Stock",,1.16,1460312.92,0.32,True,0.15,False,0.13,False,2026-12-09
+CDZI,B,"Cadiz, Inc. - Common Stock",,3.21,4039027.60,0.21,True,0.07,False,0.06,False,2026-12-09
+CGEM,B,"Cullinan Therapeutics, Inc. - Common Stock",,10.32,10289623.77,0.26,True,0.12,False,0.06,False,2026-12-09
+CHGA,B,Change Agents Corporation  - Common Stock,,1.03,3588286.54,1.52,True,0.44,True,0.85,True,2026-12-09
+CHOW,B,ChowChow Cloud International Holdings Limited Ordinary Shares,,3.57,11147641.96,0.50,True,0.01,False,0.06,False,2026-12-09
+CHPT,B,"ChargePoint Holdings, Inc. Common Stock",,7.93,11972893.90,0.81,True,0.06,False,0.21,True,2026-12-09
+CHRN,B,ChronoScale Holdings Corporation - Common Stock,,9.22,2651389.91,0.67,True,0.25,True,0.18,False,2026-12-09
+CHSN,B,Chanson International Holding - Class A Ordinary Shares,,4.18,26057774.72,1.42,True,0.24,True,0.29,True,2026-12-09
+CIFR,B,Cipher Digital Inc. - Common Stock,,7.55,358037285.32,0.23,True,0.02,False,0.15,False,2026-12-09
+CIIT,B,"Tianci International, Inc. - Common Stock",,1.35,4071005.11,0.67,True,0.16,False,0.28,True,2026-12-09
+CLNE,B,Clean Energy Fuels Corp. - Common Stock,,1.35,3653492.86,0.20,True,0.09,False,0.03,False,2026-12-09
+CLSK,B,"CleanSpark, Inc. - Common Stock",,5.33,129837108.96,0.33,True,0.05,False,0.13,False,2026-12-09
+CLVT,B,Clarivate Plc Ordinary Shares,,2.01,9263282.10,0.22,True,0.03,False,0.11,False,2026-12-09
+CNSY,B,"Cerenome, Inc. - Common Stock",,0.88,1816763.33,0.25,True,0.09,False,0.12,False,2026-12-09
+CNTN,B,"Canton Strategic Holdings, Inc. - Common Stock",,1.17,1027236.64,0.29,True,0.05,False,0.08,False,2026-12-09
+CODX,B,"Co-Diagnostics, Inc. - Common Stock",,1.36,4637839.95,1.89,True,0.17,False,0.18,False,2026-12-09
+CORZ,B,"Core Scientific, Inc. - Common Stock",,11.84,216832149.04,0.25,True,0.06,False,0.07,False,2026-12-09
+CORZW,B,"Core Scientific, Inc. - Tranche 1 Warrants",,5.11,1792136.53,0.64,True,0.14,False,0.16,False,2026-12-09
+CRBP,B,"Corbus Pharmaceuticals Holdings, Inc. - Common Stock",,2.89,3197988.09,0.24,True,0.11,False,0.07,False,2026-12-09
+CRE,B,Cre8 Enterprise Limited - Class A Ordinary Shares,,2.84,3841874.92,0.63,True,0.17,False,0.40,True,2026-12-09
+CRIS,B,"Curis, Inc. - Common Stock",,5.08,8584808.84,0.29,True,0.05,False,0.12,False,2026-12-09
+CRML,B,Critical Metals Corp. - Ordinary Shares,,2.59,34335047.70,0.52,True,0.22,True,0.13,False,2026-12-09
+CRVO,B,CervoMed Inc. - Common Stock,,2.11,1540258.21,0.25,True,0.01,False,0.04,False,2026-12-09
+CRVS,B,"Corvus Pharmaceuticals, Inc. - Common Stock",,11.24,11210769.70,0.23,True,0.10,False,0.08,False,2026-12-09
+CSIQ,B,Canadian Solar Inc. - Common Shares,,3.84,26714572.63,0.68,True,0.13,False,0.16,False,2026-12-09
+CUE,B,"Cue Biopharma, Inc. - Common Stock",,8.73,8212760.26,0.46,True,0.00,False,0.23,True,2026-12-09
+CURR,B,Currenc Group Inc. - Ordinary Shares,,0.91,1418381.74,2.16,True,0.59,True,0.63,True,2026-12-09
+CYH,B,"Community Health Systems, Inc. Common Stock",,1.10,5211911.24,0.54,True,0.29,True,0.13,False,2026-12-09
+CYPH,B,Cypherpunk Technologies Inc. - Common Stock,,1.40,30314560.77,0.67,True,0.32,True,0.23,True,2026-12-09
+DAKT,B,"Daktronics, Inc. - Common Stock",,16.74,9797206.01,0.20,True,0.12,False,0.10,False,2026-12-09
+DBI,B,Designer Brands Inc. Class A Common Stock,,3.95,3647622.25,0.31,True,0.10,False,0.10,False,2026-12-09
+DBVT,B,DBV Technologies S.A. - American Depositary Shares,,7.73,4086422.29,0.25,True,0.15,False,0.10,False,2026-12-09
+DDC,B,DDC Enterprise Limited Class A Ordinary Shares,,1.38,3419005.33,0.63,True,0.01,False,0.21,True,2026-12-09
+DDD,B,3D Systems Corporation Common Stock,,1.25,6953785.78,0.25,True,0.10,False,0.06,False,2026-12-09
+DFDV,B,DeFi Development Corp. - Common Stock,,2.16,3879129.70,0.31,True,0.04,False,0.11,False,2026-12-09
+DFH,B,"Dream Finders Homes, Inc. Class A Common Stock",,10.11,12155206.19,0.21,True,0.05,False,0.07,False,2026-12-09
+DFNS,B,T3 Defense Inc. - Common Stock,,1.12,3375933.63,0.45,True,0.10,False,0.08,False,2026-12-09
+DGXX,B,Digi Power X Inc. - Common Subordinate Voting Shares,,2.12,5980568.22,0.36,True,0.16,False,0.09,False,2026-12-09
+DJT,B,Trump Media & Technology Group Corp. - Common Stock,,3.27,35998759.96,0.39,True,0.25,True,0.12,False,2026-12-09
+DKI,B,DarkIris Inc. - Class A Ordinary Shares,,1.10,5068553.08,0.33,True,0.00,False,0.14,False,2026-12-09
+DMRC,B,Digimarc Corporation - Common Stock,,5.23,1284067.23,0.36,True,0.17,False,0.08,False,2026-12-09
+DNA,B,"Ginkgo Bioworks Holdings, Inc. Class A Common Stock",,7.33,22047982.20,0.22,True,0.10,False,0.11,False,2026-12-09
+DPRO,B,Draganfly Inc. - Common Shares,,2.55,2312142.86,0.22,True,0.08,False,0.13,False,2026-12-09
+DPU,B,Nexpu Ltd. - Class A Ordinary Shares,,0.97,2597034.47,0.58,True,0.19,False,0.49,True,2026-12-09
+DQ,B,"DAQO New Energy Corp. American Depositary Shares, each representing five ordinary shares",,9.00,6028028.68,0.21,True,0.10,False,0.08,False,2026-12-09
+DSGN,B,"Design Therapeutics, Inc. - Common Stock",,9.10,4077637.55,0.26,True,0.12,False,0.10,False,2026-12-09
+DTIL,B,"Precision BioSciences, Inc. - Common Stock",,8.28,3856767.29,0.21,True,0.01,False,0.13,False,2026-12-09
+DUOT,B,"Duos Technologies Group, Inc. - Common Stock",,2.60,5163122.57,0.21,True,0.11,False,0.06,False,2026-12-09
+ECOR,B,"electroCore, Inc. - Common Stock",,4.11,1107539.21,0.41,True,0.25,True,0.14,False,2026-12-09
+EDHL,B,Everbright Digital Holding Limited - Ordinary Shares,,8.17,7892514.87,0.26,True,0.07,False,0.03,False,2026-12-09
+EDIT,B,"Editas Medicine, Inc. - Common Stock",,1.85,5129459.12,0.21,True,0.05,False,0.06,False,2026-12-09
+EDSA,B,"Edesa Biotech, Inc. - Common Shares",,2.23,7591294.51,0.31,True,0.09,False,0.11,False,2026-12-09
+EGAN,B,eGain Corporation - Common Stock,,5.07,1049359.76,0.22,True,0.14,False,0.13,False,2026-12-09
+EGG,B,Enigmatig Limited Class A Ordinary Shares,,11.66,1810073.67,0.32,True,0.01,False,0.04,False,2026-12-09
+EH,B,EHang Holdings Limited - ADS,,2.40,2574984.88,0.25,True,0.01,False,0.10,False,2026-12-09
+EHGO,B,Eshallgo Inc. - Class A Ordinary Shares,,2.70,6382069.78,1.78,True,0.38,True,0.77,True,2026-12-09
+EIKN,B,"Eikon Therapeutics, Inc. - Common Stock",,5.05,2456635.75,0.34,True,0.19,False,0.14,False,2026-12-09
+ELAB,B,PMGC Holdings Inc. - Common Stock,,1.09,1097350.59,0.24,True,0.12,False,0.07,False,2026-12-09
+ELDN,B,"Eledon Pharmaceuticals, Inc. - Common Stock",,1.70,2310526.83,0.43,True,0.14,False,0.10,False,2026-12-09
+ELPW,B,Elong Power Holding Limited - Class A Ordinary Shares,,0.82,9452902.48,0.75,True,0.05,False,0.36,True,2026-12-09
+ELVA,B,Electrovaya Inc. - Common Shares,,3.83,2099547.31,0.25,True,0.08,False,0.06,False,2026-12-09
+ELVR,B,Elevra Lithium Limited - American Depository Shares,,18.89,2169616.38,0.29,True,0.19,False,0.11,False,2026-12-09
+ENTX,B,Entera Bio Ltd. - Ordinary Shares,,3.44,1219013.96,0.30,True,0.10,False,0.06,False,2026-12-09
+ENVX,B,Enovix Corporation - Common Stock,,1.13,17020420.14,0.36,True,0.06,False,0.10,False,2026-12-09
+EOSE,B,"Eos Energy Enterprises, Inc. - Common Stock",,1.54,37325102.53,0.37,True,0.16,False,0.08,False,2026-12-09
+EPRX,B,Eupraxia Pharmaceuticals Inc. - Common Stock,,2.93,8571934.03,2.00,True,0.54,True,0.59,True,2026-12-09
+EROC,B,"ERock, Inc. Class A Common Stock",,7.65,24769233.65,0.33,True,0.03,False,0.11,False,2026-12-09
+ETRA,B,"Electra Therapeutics, Inc. - Common stock",,9.24,3137771.53,0.31,True,0.08,False,0.14,False,2026-12-09
+EVEX,B,"Eve Holding, Inc. Common Stock",,1.28,1854472.44,0.21,True,0.10,False,0.06,False,2026-12-09
+EVGO,B,EVgo Inc. - Common Stock,,1.36,10795438.74,0.24,True,0.14,False,0.06,False,2026-12-09
+EXFY,B,"Expensify, Inc. - Class A Common Stock",,1.52,1321747.42,0.50,True,0.13,False,0.28,True,2026-12-09
+EZGO,B,EZGO Technologies Ltd. - Ordinary Shares,,5.72,21908731.44,0.80,True,0.09,False,0.22,True,2026-12-09
+FAC,B,Factorial Energy Inc. - Class A Common Stock,,5.10,2184254.90,0.20,True,0.05,False,0.07,False,2026-12-09
+FATE,B,"Fate Therapeutics, Inc. - Common Stock",,0.93,2468868.67,0.26,True,0.07,False,0.04,False,2026-12-09
+FCEL,B,"FuelCell Energy, Inc. - Common Stock",,8.91,53446445.26,0.40,True,0.20,True,0.11,False,2026-12-09
+FCUV,B,Focus Universal Inc. - Common Stock,,3.71,31008080.02,0.24,True,0.05,False,0.10,False,2026-12-09
+FDMT,B,"4D Molecular Therapeutics, Inc. - Common Stock",,10.51,12719138.78,0.20,True,0.07,False,0.09,False,2026-12-09
+FGL,B,Founder Group Limited - Class A Ordinary Shares,,0.82,11446137.96,1.96,True,0.30,True,0.65,True,2026-12-09
+FHTX,B,Foghorn Therapeutics Inc. - Common Stock,,2.08,1370527.74,0.22,True,0.08,False,0.11,False,2026-12-09
+FINV,B,FinVolution Group American Depositary Shares,,2.87,3109473.77,0.24,True,0.03,False,0.05,False,2026-12-09
+FIP,B,FTAI Infrastructure Inc. - Common Stock,,3.33,6429991.06,0.26,True,0.11,False,0.08,False,2026-12-09
+FISN,B,"Deep Fission, Inc. - Common Stock",,3.91,2626680.48,0.52,True,0.02,False,0.16,False,2026-12-09
+FLNC,B,"Fluence Energy, Inc. - Class A Common Stock",,5.48,46661050.69,0.21,True,0.02,False,0.07,False,2026-12-09
+FMC,B,FMC Corporation Common Stock,,4.02,34042729.12,0.22,True,0.01,False,0.10,False,2026-12-09
+FRMI,B,Fermi Inc. - Common Stock,,2.28,61405425.27,0.44,True,0.15,False,0.12,False,2026-12-09
+FRNM,B,"Freenome, Inc. - Common stock",,8.46,8769131.63,0.22,True,0.10,False,0.06,False,2026-12-09
+FTFT,B,Future FinTech Group Inc. - Common Stock,,2.88,2139346.89,0.29,True,0.13,False,0.13,False,2026-12-09
+FTH,B,"Faeth Therapeutics, Inc.  - Common Stock",,8.12,8150239.42,0.32,True,0.12,False,0.12,False,2026-12-09
+FUBO,B,FuboTV Inc. Class A Common Stock,,5.17,11340295.71,0.26,True,0.09,False,0.12,False,2026-12-09
+FWDI,B,"Forward Industries, Inc. - Common Stock",,3.09,8404158.09,0.36,True,0.13,False,0.11,False,2026-12-09
+GDHG,B,Golden Heaven Group Holdings Ltd.  - Class A Ordinary Shares,,2.05,9134472.27,2.10,True,0.49,True,0.21,True,2026-12-09
+GDRX,B,"GoodRx Holdings, Inc. - Class A Common Stock",,2.02,5879259.43,0.20,True,0.11,False,0.04,False,2026-12-09
+GEMI,B,"Gemini Space Station, Inc. - Class A Common Stock",,1.42,4450863.53,0.27,True,0.01,False,0.10,False,2026-12-09
+GIXI,B,Gix Internet Ltd. - Ordinary Shares,,2.92,2369467.42,1.04,True,0.29,True,0.13,False,2026-12-09
+GLAS,B,Glass House Brands Inc. Subordinate Voting Shares,,2.09,7012913.25,0.21,True,0.03,False,0.09,False,2026-12-09
+GLSI,B,"Greenwich LifeSciences, Inc. - Common stock",,18.02,4778982.01,0.44,True,0.10,False,0.08,False,2026-12-09
+GLXY,B,Galaxy Digital Inc. - Class A common stock,,10.79,132889933.22,0.29,True,0.08,False,0.12,False,2026-12-09
+GMEX,B,GMEX ROBOTICS CORPORATION - Class A Ordinary Shares,,1.35,2272664.07,0.67,True,0.32,True,0.12,False,2026-12-09
+GMM,B,Global Mofy AI Limited  - Class A Ordinary Shares,,1.01,13311708.90,0.48,True,0.07,False,0.18,False,2026-12-09
+GMTL,B,Guardian Metal Resources PLC ADS,,4.37,1263391.28,0.21,True,0.10,False,0.14,False,2026-12-09
+GOGO,B,Gogo Inc. - Common Stock,,2.72,8964938.87,0.25,True,0.07,False,0.04,False,2026-12-09
+GOSS,B,"Gossamer Bio, Inc. - Common Stock",,9.29,2558446.14,0.26,True,0.11,False,0.05,False,2026-12-09
+GOTU,B,Gaotu Techedu Inc. American Depositary Shares,,1.71,1101431.10,0.25,True,0.14,False,0.10,False,2026-12-09
+GRML,B,Greenland Mines Ltd - Common Stock,,4.55,3362486.74,0.27,True,0.11,False,0.10,False,2026-12-09
+GRRR,B,Gorilla Technology Group Inc. - Ordinary shares,,6.72,9095487.17,0.31,True,0.10,False,0.08,False,2026-12-09
+GSIT,B,"GSI Technology, Inc. - Common Stock",,3.17,2071478.32,0.32,True,0.00,False,0.18,False,2026-12-09
+HCAI,B,"Huachen AI Parking Management Technology Holding Co., Ltd. - Class A Ordinary Shares",,2.65,2583755.84,1.19,True,0.05,False,0.13,False,2026-12-09
+HIVE,B,HIVE Digital Technologies Ltd - Common Shares,,1.41,16623140.38,0.28,True,0.08,False,0.13,False,2026-12-09
+HLP,B,Hongli Group Inc. - Class A Ordinary Shares,,3.19,1188227.21,0.22,True,0.01,False,0.05,False,2026-12-09
+HNRG,B,Hallador Energy Company - Common Stock,,9.78,10227646.92,0.24,True,0.07,False,0.11,False,2026-12-09
+HQ,B,Horizon Quantum Holdings Ltd. - Class A Ordinary Shares,,9.80,1645034.32,0.46,True,0.18,False,0.14,False,2026-12-09
+HSDT,B,Solana Company - Class A Common Stock,,1.36,1107380.05,0.22,True,0.14,False,0.08,False,2026-12-09
+HTZ,B,"Hertz Global Holdings, Inc - Common Stock",,0.93,27790163.03,0.23,True,0.10,False,0.09,False,2026-12-09
+HYLN,B,Hyliion Holdings Corp. Class A Common Stock,,2.20,4664537.98,0.30,True,0.14,False,0.09,False,2026-12-09
+IAM,B,"Iambic Therapeutics, Inc. - Common Stock",,16.95,6575308.11,0.37,True,0.16,False,0.10,False,2026-12-09
+ICCM,B,IceCure Medical Ltd. - Ordinary Shares,,1.01,1025765.25,0.80,True,0.11,False,0.31,True,2026-12-09
+IEP,B,Icahn Enterprises L.P. - Depositary Units representing Limited Partner Interests,,2.43,11584760.22,0.60,True,0.15,False,0.19,False,2026-12-09
+IFRX,B,InflaRx N.V. - Common Stock,,1.15,1245267.61,0.23,True,0.12,False,0.09,False,2026-12-09
+IMSR,B,Terrestrial Energy Inc. - Common Stock,,2.72,5607349.54,0.26,True,0.03,False,0.16,False,2026-12-09
+IMUX,B,"Immunic, Inc.  - Common Stock",,0.97,3967734.73,10.00,True,0.90,True,0.86,True,2026-12-09
+INDI,B,"indie Semiconductor, Inc. - Class A Common Stock",,1.71,13073242.35,0.34,True,0.08,False,0.13,False,2026-12-09
+INFQ,B,"Infleqtion, Inc. Common Stock",,9.07,67130088.27,0.23,True,0.10,False,0.09,False,2026-12-09
+INHD,B,Inno Holdings Inc. - Common Stock,,1.62,3542938.69,0.55,True,0.25,True,0.15,False,2026-12-09
+INIO,B,INNIO N.V. - Ordinary Shares,,14.63,87664414.27,0.21,True,0.08,False,0.06,False,2026-12-09
+INLF,B,INLIF LIMITED - Class A Ordinary shares,,1.73,19181275.53,0.31,True,0.16,False,0.11,False,2026-12-09
+INSE,B,"Inspired Entertainment, Inc. - Common Stock",,3.28,2108691.01,0.21,True,0.04,False,0.06,False,2026-12-09
+IPSC,B,"Century Therapeutics, Inc. - Common Stock",,1.75,1427170.45,0.33,True,0.06,False,0.13,False,2026-12-09
+IPX,B,IperionX Limited - American Depositary Share,,12.07,4304927.47,0.32,True,0.16,False,0.11,False,2026-12-09
+IPXG,B,Inection Point Acquisition Corp. VII  - Class A Ordinary Shares,,6.70,1343915.50,1.55,True,0.32,True,0.15,False,2026-12-02
+IREN,B,IREN Limited - Ordinary Shares,,14.29,1400715914.15,0.35,True,0.12,False,0.11,False,2026-12-09
+JACK,B,Jack In The Box Inc. - Common Stock,,12.33,7004002.54,0.29,True,0.13,False,0.07,False,2026-12-09
+JAGX,B,"Jaguar Health, Inc. - Common Stock",,6.53,9142516.15,1.36,True,0.24,True,0.62,True,2026-12-09
+JBLU,B,JetBlue Airways Corporation - Common Stock,,3.30,83834652.35,0.30,True,0.18,False,0.08,False,2026-12-09
+JELD,B,"JELD-WEN Holding, Inc. Common Stock",,0.83,1227567.80,0.21,True,0.09,False,0.07,False,2026-12-09
+JILL,B,"J. Jill, Inc. Common Stock",,13.46,4432087.47,0.54,True,0.30,True,0.25,True,2026-12-09
+JKS,B,Jinko Holdings Limited American Depositary Shares (each representing 4 Ordinary Shares),,7.10,7843111.70,0.26,True,0.07,False,0.09,False,2026-12-09
+JLHL,B,Julong Holding Limited - Class A Ordinary Shares,,8.91,7718237.69,1.84,True,0.56,True,1.23,True,2026-12-09
+JMIA,B,"Jumia Technologies AG American Depositary Shares, each representing two Ordinary Shares",,3.81,14548552.51,0.46,True,0.05,False,0.19,False,2026-12-09
+JZ,B,Jianzhi Education Technology Group Company Limited - American Depositary Shares,,1.32,1131739.83,1.08,True,0.53,True,0.67,True,2026-12-09
+KDK,B,"Kodiak AI, Inc. - Common Stock",,1.25,9065168.55,0.47,True,0.24,True,0.12,False,2026-12-09
+KEEL,B,Keel Infrastructure Corp. - Common Stock,,1.43,49620358.05,0.41,True,0.10,False,0.11,False,2026-12-09
+KLC,B,"KinderCare Learning Companies, Inc. Common Stock",,1.11,1648099.32,0.20,True,0.07,False,0.07,False,2026-12-09
+KLRA,B,"Kailera Therapeutics, Inc. - Common stock",,13.53,9388551.76,0.20,True,0.07,False,0.05,False,2026-12-09
+KOPN,B,Kopin Corporation - Common Stock,,2.84,11421741.96,0.21,True,0.13,False,0.10,False,2026-12-09
+KPLT,B,"Katapult Holdings, Inc. - Common Stock",,9.56,3239795.74,0.55,True,0.08,False,0.17,False,2026-12-09
+KRRO,B,"Korro Bio, Inc. - Common Stock",,11.58,2718579.50,0.32,True,0.16,False,0.09,False,2026-12-09
+KULR,B,"KULR Technology Group, Inc. Common Stock",,1.32,1281130.81,0.29,True,0.15,False,0.12,False,2026-12-09
+KURA,B,"Kura Oncology, Inc. - Common Stock",,7.47,17802097.23,0.20,True,0.13,False,0.07,False,2026-12-09
+KXIN,B,Kaixin Holdings - Ordinary Shares,,3.68,2702201.17,0.59,True,0.18,False,0.33,True,2026-12-09
+KZIA,B,Kazia Therapeutics Limited - American Depositary Shares,,4.86,1663771.58,0.42,True,0.13,False,0.10,False,2026-12-09
+LABT,B,Lakewood-Amedex Biotherapeutics Inc. - Common Stock,,3.28,15429876.17,0.60,True,0.01,False,0.23,True,2026-12-09
+LAC,B,Lithium Americas Corp. Common Shares,,1.20,16356291.36,0.20,True,0.09,False,0.08,False,2026-12-09
+LAES,B,SEALSQ Corp - Ordinary Shares,,3.06,72344366.57,0.60,True,0.13,False,0.21,True,2026-12-09
+LCID,B,"Lucid Group, Inc. - Common Stock",,2.57,39305932.34,0.30,True,0.09,False,0.14,False,2026-12-09
+LCTX,B,"Lineage Cell Therapeutics, Inc. Common Stock",,0.82,1733634.61,0.25,True,0.05,False,0.07,False,2026-12-09
+LE,B,"Lands' End, Inc. - Common Stock",,6.96,2101107.75,0.24,True,0.03,False,0.10,False,2026-12-09
+LEGN,B,Legend Biotech Corporation - American Depositary Shares,,17.01,55619641.81,0.22,True,0.08,False,0.07,False,2026-12-09
+LENZ,B,"LENZ Therapeutics, Inc. - Common Stock",,2.67,3357988.37,0.31,True,0.19,False,0.12,False,2026-12-09
+LGHL,B,Lion Group Holding Ltd. - American Depositary Share,,0.80,3242616.35,0.44,True,0.13,False,0.15,False,2026-12-09
+LICN,B,Lichen International Limited - Class A Ordinary Shares,,1.37,6444306.17,0.84,True,0.36,True,0.24,True,2026-12-09
+LIME,B,"Neutron Holdings, Inc. - Common Stock",,15.91,12770941.09,0.43,True,0.23,True,0.10,False,2026-12-09
+LODE,B,Comstock Inc. Common Stock,,1.28,2493495.67,0.22,True,0.10,False,0.07,False,2026-12-09
+LPTH,B,"LightPath Technologies, Inc. - Class A Common Stock",,6.18,18370978.52,0.26,True,0.13,False,0.09,False,2026-12-09
+LRMR,B,"Larimar Therapeutics, Inc. - Common Stock",,2.76,4330772.78,0.46,True,0.23,True,0.13,False,2026-12-09
+LTBR,B,Lightbridge Corporation - Common Stock,,3.33,3015778.88,0.21,True,0.08,False,0.07,False,2026-12-09
+LTGO,B,"Latigo Biotherapeutics, Inc. - Common Stock",,11.70,4724487.50,0.37,True,0.21,True,0.12,False,2026-12-09
+LU,B,Lufax Holding Ltd American Depositary Shares (each representing twenty (20) Ordinary Shares),,7.92,2925510.57,0.24,True,0.06,False,0.06,False,2026-12-09
+LUMN,B,"Lumen Technologies, Inc.  - Common Stock",,4.66,70727018.98,0.27,True,0.11,False,0.13,False,2026-12-09
+LUNG,B,Pulmonx Corporation - Common Stock,,2.95,3338473.02,0.43,True,0.13,False,0.24,True,2026-12-09
+LUNR,B,"Intuitive Machines, Inc. - Class A Common Stock",,10.25,104047388.88,0.21,True,0.09,False,0.07,False,2026-12-09
+LVWR,B,"LiveWire Group, Inc. Common Stock",,1.33,6377447.64,0.85,True,0.25,True,0.13,False,2026-12-09
+LWLG,B,"Lightwave Logic, Inc. - Common Stock",,3.09,14136278.98,0.26,True,0.13,False,0.09,False,2026-12-09
+LXEO,B,"Lexeo Therapeutics, Inc. - Common Stock",,3.47,9186618.39,0.28,True,0.18,False,0.07,False,2026-12-09
+LYEL,B,"Lyell Immunopharma, Inc. - Common Stock",,15.96,3793712.52,0.20,True,0.02,False,0.10,False,2026-12-09
+MAMA,B,"Mama's Creations, Inc. - Common Stock",,9.05,10765288.86,0.54,True,0.21,True,0.24,True,2026-12-09
+MARA,B,"MARA Holdings, Inc. - Common Stock",,5.52,254256344.29,0.39,True,0.05,False,0.17,False,2026-12-09
+MBLY,B,Mobileye Global Inc. - Class A Common Stock,,4.35,44210908.86,0.24,True,0.14,False,0.09,False,2026-12-09
+MEC,B,"Mayville Engineering Company, Inc. Common Stock",,11.76,7354026.63,0.22,True,0.10,False,0.10,False,2026-12-09
+MEDS,B,"DataMeds AI, Inc. - Common Stock",,1.28,11792332.21,0.26,True,0.04,False,0.05,False,2026-12-09
+MEI,B,"Methode Electronics, Inc. Common Stock",,10.17,7627714.78,0.24,True,0.10,False,0.11,False,2026-12-09
+METC,B,"Ramaco Resources, Inc. - Class A Common Stock",,5.87,14695572.26,0.48,True,0.21,True,0.14,False,2026-12-09
+MF,B,MindForge Inc. - Class A Ordinary Shares,,18.10,2291988.14,0.27,True,0.02,False,0.12,False,2026-12-09
+MGNX,B,"MacroGenics, Inc. - Common Stock",,2.01,1854474.32,0.29,True,0.08,False,0.13,False,2026-12-09
+MLYS,B,"Mineralys Therapeutics, Inc. - Common Stock",,13.99,28102274.38,0.20,True,0.06,False,0.05,False,2026-12-09
+MNDR,B,Mobile-health Network Solutions - Class A Ordinary Shares,,0.85,3415209.43,0.34,True,0.20,True,0.18,False,2026-12-09
+MNRO,B,"Monro, Inc.  - Common Stock",,6.40,14513339.95,0.34,True,0.15,False,0.09,False,2026-12-09
+MNTK,B,"Montauk Renewables, Inc. - Common Stock",,0.84,1251295.23,0.52,True,0.11,False,0.13,False,2026-12-09
+MNTN,B,"MNTN, Inc. Class A Common Stock",,5.72,9599203.74,0.20,True,0.09,False,0.05,False,2026-12-09
+MNTS,B,Momentus Inc. - Class A Common Stock,,1.67,1847784.39,0.33,True,0.17,False,0.09,False,2026-12-09
+MOBI,B,"Mobia Medical, Inc. - Common Stock",,17.87,3441254.43,0.31,True,0.10,False,0.11,False,2026-12-09
+MOBX,B,"Mobix Labs, Inc. - Class A Common Stock",,1.75,8898196.75,1.14,True,0.43,True,0.87,True,2026-12-09
+MPLT,B,"MapLight Therapeutics, Inc. - Common Stock",,6.84,2669779.24,0.30,True,0.04,False,0.16,False,2026-12-09
+MPT,B,"Medical Properties Trust, Inc. common stock",,1.88,48089762.71,0.23,True,0.10,False,0.08,False,2026-12-09
+MPU,B,Mega Matrix Inc. Class A Ordinary Shares,,6.02,1696340.85,0.87,True,0.33,True,0.19,False,2026-12-09
+MRKR,B,"Marker Therapeutics, Inc. - Common Stock",,0.93,1878081.40,0.38,True,0.21,True,0.14,False,2026-12-09
+MVIS,B,"MicroVision, Inc. - Common Stock",,1.00,1290594.42,0.27,True,0.10,False,0.05,False,2026-12-09
+MX,B,Magnachip Semiconductor Corporation Common Stock,,2.25,1750493.01,0.20,True,0.12,False,0.09,False,2026-12-09
+MYND,B,"Mynd.ai, Inc. American Depositary Shares",,2.03,3621407.85,3.61,True,0.53,True,1.18,True,2026-12-09
+MYSE,B,"Myseum.AI, Inc. - Common Stock",,1.20,3406090.44,1.48,True,0.71,True,0.98,True,2026-12-09
+NAUT,B,"Nautilus Biotechnology, Inc. - Common Stock",,2.27,11192769.00,0.20,True,0.06,False,0.06,False,2026-12-09
+NB,B,NioCorp Developments Ltd. - Common Stock,,2.34,6704142.82,0.35,True,0.15,False,0.09,False,2026-12-09
+NCT,B,Intercont (Cayman) Limited - Class A Ordinary shares,,4.79,3952228.50,0.61,True,0.08,False,0.19,False,2026-12-09
+NEOV,B,NeoVolta Inc. - Common Stock,,1.83,2055892.42,0.37,True,0.19,False,0.08,False,2026-12-09
+NFE,B,New Fortress Energy Inc. - Class A Common Stock,,4.62,1945417.63,0.39,True,0.17,False,0.14,False,2026-12-09
+NN,B,NextNav Inc. - Common stock,,9.92,28706333.00,0.23,True,0.10,False,0.05,False,2026-12-09
+NNE,B,Nano Nuclear Energy Inc. - common stock,,7.68,22675695.27,0.41,True,0.23,True,0.14,False,2026-12-09
+NRGV,B,"Energy Vault Holdings, Inc. Common Stock",,3.13,16428963.88,0.26,True,0.14,False,0.07,False,2026-12-09
+NRXP,B,"NRX Pharmaceuticals, Inc. - Common Stock",,1.80,3428238.78,0.26,True,0.14,False,0.08,False,2026-12-09
+NTCL,B,NETCLASS TECHNOLOGY INC - Class A Ordinary Shares,,1.86,2542690.26,0.29,True,0.02,False,0.10,False,2026-12-09
+NTHI,B,"NeOnc Technologies Holdings, Inc. - Common Stock",,2.33,1770719.62,2.04,True,0.31,True,0.41,True,2026-12-09
+NUS,B,"Nu Skin Enterprises, Inc. Common Stock",,5.16,5483796.90,0.46,True,0.31,True,0.43,True,2026-12-09
+NUWE,B,"Nuwellis, Inc. - Common Stock",,4.98,3506669.85,0.23,True,0.04,False,0.06,False,2026-12-09
+NVA,B,Nova Minerals Corp Common Stock,,3.18,2774116.32,0.37,True,0.26,True,0.13,False,2026-12-09
+NVTS,B,Navitas Semiconductor Corporation - Common Stock,,7.33,109105999.29,0.30,True,0.16,False,0.09,False,2026-12-09
+NWCL,B,newcleo plc - Ordinary Shares,,2.38,1511030.38,0.38,True,0.16,False,0.09,False,2026-12-09
+NWGL,B,CL Workshop Group Limited - American Depositary Shares,,2.13,6163585.83,0.27,True,0.11,False,0.10,False,2026-12-09
+OCC,B,Optical Cable Corporation - Common Stock,,8.27,1187509.73,0.32,True,0.15,False,0.09,False,2026-12-09
+OCGN,B,"Ocugen, Inc. - Common Stock",,1.12,8365027.03,0.36,True,0.16,False,0.15,False,2026-12-09
+OCS,B,Oculis Holding AG - Ordinary shares,,8.72,4592590.56,0.23,True,0.02,False,0.06,False,2026-12-09
+OCUL,B,"Ocular Therapeutix, Inc. - Common Stock",,5.44,19074083.75,0.23,True,0.14,False,0.09,False,2026-12-09
+ODTX,B,"Odyssey Therapeutics, Inc. - Common Stock",,19.65,6530702.65,0.22,True,0.07,False,0.09,False,2026-12-09
+OI,B,"O-I Glass, Inc. Common Stock",,4.11,20334805.40,0.22,True,0.15,False,0.14,False,2026-12-09
+OKLO,B,Oklo Inc. Class A common stock,,19.70,222082831.32,0.32,True,0.13,False,0.13,False,2026-12-09
+OMH,B,Ohmyhome Limited - Class A Ordinary Shares,,2.35,163604935.37,6.79,True,0.79,True,0.64,True,2026-12-07
+ONCO,B,"Onconetix, Inc.  - Common Stock",,1.82,1777044.65,0.53,True,0.15,False,0.15,False,2026-12-09
+ONDS,B,Ondas Inc - Common Stock,,4.12,209426311.50,0.20,True,0.07,False,0.06,False,2026-12-09
+OPEN,B,Opendoor Technologies Inc  - Common Stock,,1.17,58022579.45,0.24,True,0.00,False,0.09,False,2026-12-09
+OPTU,B,"Optimum Communications, Inc. Class A common stock",,0.79,2698851.89,0.42,True,0.01,False,0.17,False,2026-12-09
+OPTX,B,"Syntec Optics Holdings, Inc. - Class A Common Stock",,7.15,5011675.83,0.33,True,0.20,True,0.08,False,2026-12-09
+OSS,B,"One Stop Systems, Inc. - Common Stock",,5.04,6484668.86,0.24,True,0.09,False,0.10,False,2026-12-09
+OWLT,B,"Owlet, Inc. Class A Common Stock",,3.12,1004611.39,0.24,True,0.01,False,0.10,False,2026-12-09
+PACK,B,Ranpak Holdings Corp Class A Common Stock,,2.97,2182242.67,0.24,True,0.11,False,0.12,False,2026-12-09
+PAL,B,"Proficient Auto Logistics, Inc. - Common Stock",,3.35,1738643.10,0.20,True,0.03,False,0.09,False,2026-12-09
+PALI,B,"Palisade Bio, Inc. - Common Stock",,1.08,4011490.48,0.33,True,0.16,False,0.11,False,2026-12-09
+PATH,B,"UiPath, Inc. Class A Common Stock",,9.79,352730057.18,0.20,True,0.14,False,0.09,False,2026-12-09
+PAVS,B,Paranovus Entertainment Technology Ltd. - Class A Ordinary Shares,,2.49,1767102.90,0.36,True,0.17,False,0.15,False,2026-12-09
+PAYS,B,"Paysign, Inc. - Common Stock",,14.03,15524796.34,0.22,True,0.14,False,0.05,False,2026-12-09
+PCT,B,"PureCycle Technologies, Inc. - Common stock",,2.23,16571211.73,0.32,True,0.19,False,0.18,False,2026-12-09
+PD,B,"PagerDuty, Inc. Common Stock",,16.80,24635347.45,0.23,True,0.14,False,0.09,False,2026-12-09
+PDYN,B,Palladyne AI Corp. - Common stock,,3.09,3737804.75,0.27,True,0.12,False,0.09,False,2026-12-09
+PESI,B,"Perma-Fix Environmental Services, Inc. - Common Stock",,12.56,3785721.15,0.21,True,0.10,False,0.07,False,2026-12-09
+PHAT,B,"Phathom Pharmaceuticals, Inc. - Common Stock",,5.23,8371391.69,0.23,True,0.09,False,0.08,False,2026-12-09
+PHR,B,"Phreesia, Inc. Common Stock",,11.43,9349327.05,0.23,True,0.11,False,0.07,False,2026-12-09
+PL,B,Planet Labs PBC Class A Common Stock,,11.82,91457792.14,0.21,True,0.03,False,0.09,False,2026-12-09
+PLAB,B,"Photronics, Inc. - Common Stock",,19.50,31758422.93,0.49,True,0.30,True,0.23,True,2026-12-09
+PLAY,B,"Dave & Buster's Entertainment, Inc. - Common Stock",,6.27,11856658.55,0.25,True,0.03,False,0.08,False,2026-12-09
+PLUG,B,"Plug Power, Inc. - Common Stock",,1.09,80886291.72,0.26,True,0.12,False,0.05,False,2026-12-09
+PMN,B,ProMIS Neurosciences Inc. - Common Shares,,3.40,1177315.44,0.24,True,0.14,False,0.10,False,2026-12-09
+POAS,B,Phaos Technology Holdings (Cayman) Limited Class A Ordinary Shares,,2.07,17855112.81,1.29,True,0.31,True,0.43,True,2026-12-09
+POET,B,POET Technologies Inc. - Common Shares,,4.05,39769215.16,0.32,True,0.15,False,0.09,False,2026-12-09
+PPBT,B,Purple Biotech Ltd. - American Depositary Shares,,0.83,1623856.05,1.22,True,0.17,False,0.19,False,2026-12-09
+PRE,B,Prenetics Global Limited - Class A Ordinary Share,,9.96,3621970.26,0.24,True,0.10,False,0.06,False,2026-12-09
+PRLD,B,Prelude Therapeutics Incorporated - Common Stock,,3.83,1624941.08,0.29,True,0.17,False,0.10,False,2026-12-09
+PRME,B,"Prime Medicine, Inc. - Common Stock",,4.53,23986708.31,0.23,True,0.06,False,0.08,False,2026-12-09
+PROK,B,ProKidney Corp. - Class A Ordinary Shares,,1.19,1791208.35,0.23,True,0.03,False,0.09,False,2026-12-09
+PRQR,B,ProQR Therapeutics N.V. - Ordinary Shares,,1.21,1055035.89,0.22,True,0.07,False,0.06,False,2026-12-09
+PSNY,B,Polestar Automotive Holding UK Limited - Class A ADS,,2.12,1506722.96,0.56,True,0.04,False,0.29,True,2026-12-09
+PSQL,B,Pasqal Holding SA - Ordinary Shares,,4.80,3417148.03,0.37,True,0.06,False,0.13,False,2026-12-09
+PUSA,B,Powerus Corporation - Common Stock,,1.99,1473621.56,0.34,True,0.11,False,0.11,False,2026-12-09
+PYXS,B,"Pyxis Oncology, Inc. - Common Stock",,2.02,1861232.66,0.24,True,0.05,False,0.10,False,2026-12-09
+QDEL,B,QuidelOrtho Corporation - Common Stock,,8.12,27452725.00,0.23,True,0.04,False,0.09,False,2026-12-09
+QMCO,B,Quantum Corporation - Common Stock,,15.47,20903317.84,0.20,True,0.11,False,0.07,False,2026-12-09
+QNC,B,Quantum eMotion Corp. Common Shares,,1.49,2018592.12,0.50,True,0.21,True,0.16,False,2026-12-09
+QS,B,QuantumScape Corporation - Common Stock,,2.92,56052859.03,0.28,True,0.16,False,0.09,False,2026-12-09
+QTEX,B,QTREX Quantum Ltd. - Ordinary Shares,,0.86,4177013.53,0.40,True,0.10,False,0.08,False,2026-12-09
+QTRX,B,Quanterix Corporation - Common Stock,,2.54,2257478.36,0.31,True,0.02,False,0.09,False,2026-12-09
+QUBT,B,Quantum Computing Inc. - Common Stock,,5.87,50611791.31,0.22,True,0.05,False,0.09,False,2026-12-09
+QVCG,B,"QVC Group, Inc. - Common Stock",,8.66,2460175.54,0.25,True,0.10,False,0.07,False,2026-12-09
+QXL,B,Quantum X Labs Inc. - Common Stock,,2.90,21531353.59,1.53,True,0.30,True,0.29,True,2026-12-09
+RACC,B,Research Alliance Corporation III - Class A Ordinary Shares,,9.55,1382871.31,1.45,True,0.40,True,0.36,True,2026-12-09
+RAYA,B,Erayak Power Solution Group Inc. - Class A Ordinary Shares,,1.05,7394598.95,1.78,True,0.75,True,0.76,True,2026-12-09
+RBBN,B,Ribbon Communications Inc.  - Common Stock,,1.21,1602005.34,0.33,True,0.16,False,0.15,False,2026-12-09
+RBNE,B,Robin Energy Ltd. - Common Stock,,1.06,5366359.62,0.72,True,0.39,True,0.22,True,2026-12-09
+RC,B,Ready Capital Corporation Common Stock,,4.36,2043069.89,0.66,True,0.25,True,0.22,True,2026-12-09
+RCAT,B,"Red Cat Holdings, Inc. - Common Stock",,2.16,24900814.94,0.31,True,0.16,False,0.08,False,2026-12-09
+REA,B,"Rare Earths Americas, Inc. Common Stock",,3.74,1145864.20,0.32,True,0.17,False,0.10,False,2026-12-09
+RGNX,B,REGENXBIO Inc. - Common Stock,,7.03,8648325.91,0.29,True,0.12,False,0.11,False,2026-12-09
+RGTI,B,"Rigetti Computing, Inc.  - Common stock",,11.30,220836610.72,0.20,True,0.06,False,0.11,False,2026-12-09
+RILY,B,"BRC Group Holdings, Inc. - Common Stock",,2.54,2611627.82,0.23,True,0.15,False,0.10,False,2026-12-09
+RIOT,B,"Riot Platforms, Inc. - Common Stock",,18.88,441079437.86,0.26,True,0.07,False,0.10,False,2026-12-09
+RLMD,B,"Relmada Therapeutics, Inc. - Common Stock",,3.27,6331226.13,0.29,True,0.16,False,0.07,False,2026-12-09
+RMIX,B,"Suncrete, Inc. - Class A Common Stock",,6.46,6955996.78,0.20,True,0.10,False,0.04,False,2026-12-09
+RNAC,B,"Cartesian Therapeutics, Inc. - Common Stock",,6.06,1753813.08,0.50,True,0.21,True,0.15,False,2026-12-09
+RPAY,B,Repay Holdings Corporation - Class A Common Stock,,3.65,2377997.30,0.35,True,0.10,False,0.13,False,2026-12-09
+RPD,B,"Rapid7, Inc. - Common Stock",,16.85,27297998.42,0.22,True,0.07,False,0.13,False,2026-12-09
+RTSN,B,"Retension Pharmaceuticals, Inc. - Common Stock",,10.46,1290207.31,0.26,True,0.08,False,0.08,False,2026-12-09
+RXT,B,"Rackspace Technology, Inc. - Common Stock",,1.76,14301126.94,0.38,True,0.15,False,0.13,False,2026-12-09
+RZLV,B,Rezolve AI PLC - Ordinary Shares,,1.15,10384625.45,0.25,True,0.04,False,0.13,False,2026-12-09
+SAIQ,B,WISeSat.Space Holdings Corp. - Ordinary Shares,,2.98,1604425.20,0.24,True,0.17,False,0.14,False,2026-12-09
+SANA,B,"Sana Biotechnology, Inc. - Common Stock",,2.48,8048209.25,0.23,True,0.10,False,0.08,False,2026-12-09
+SATL,B,Satellogic Inc. - Class A Common Stock,,2.43,15198497.42,0.29,True,0.11,False,0.11,False,2026-12-09
+SCTX,B,Scribe Therapeutics Inc. - Common Stock,,12.61,4850614.06,0.40,True,0.25,True,0.15,False,2026-12-09
+SDOT,B,Sadot Group Inc. - Common Stock,,1.63,2027271.96,0.90,True,0.46,True,0.24,True,2026-12-09
+SEAT,B,Vivid Seats Inc. - Class A common stock,,1.39,9393363.15,0.66,True,0.34,True,0.17,False,2026-12-09
+SECZ,B,Securitize Corp. Common Stock,,5.88,16175071.37,0.23,True,0.09,False,0.12,False,2026-12-09
+SENS,B,"Senseonics Holdings, Inc. - Common Stock",,10.83,10889344.64,0.44,True,0.20,True,0.27,True,2026-12-09
+SERV,B,Serve Robotics Inc. - Common Stock,,2.17,11001611.88,0.24,True,0.13,False,0.07,False,2026-12-09
+SGML,B,Sigma Lithium Corporation - common shares,,4.22,15316350.52,0.26,True,0.06,False,0.09,False,2026-12-09
+SGRX,B,SANGRIX INC. - Class A Ordinary Shares,,1.85,4292165.11,0.39,True,0.24,True,0.12,False,2026-12-09
+SHMD,B,SCHMID Group N.V. - Class A Ordinary Shares,,2.06,1658691.22,0.38,True,0.14,False,0.14,False,2026-12-09
+SIDU,B,"Sidus Space, Inc. - Class A Common Stock",,0.99,5119783.46,0.47,True,0.20,True,0.10,False,2026-12-09
+SIND,B,Sinda Ltd. Common Stock,,10.54,4430824.45,0.22,True,0.01,False,0.11,False,2026-12-09
+SION,B,"Sionna Therapeutics, Inc. - Common Stock",,2.91,2262205.85,0.24,True,0.06,False,0.07,False,2026-12-09
+SKIN,B,SkinHealth Systems Inc. - Class A Common Stock,,14.53,1154317.50,0.20,True,0.02,False,0.06,False,2026-12-09
+SKYA,B,"SkyAI, Inc. - Common Stock",,1.81,4201325.23,1.08,True,0.44,True,0.39,True,2026-12-09
+SLDP,B,"Solid Power, Inc. - Class A Common Stock",,1.57,7255192.73,0.27,True,0.16,False,0.08,False,2026-12-09
+SLI,B,Standard Lithium Ltd. Common Shares,,1.08,2156136.38,0.24,True,0.13,False,0.06,False,2026-12-09
+SMR,B,NuScale Power Corporation Class A Common Stock,,3.07,136612725.70,0.38,True,0.21,True,0.09,False,2026-12-09
+SMTK,B,"SmartKem, Inc. - Common Stock",,0.97,2706187.62,0.20,True,0.04,False,0.07,False,2026-12-09
+SMX,B,SMX (Security Matters) Public Limited Company - Ordinary Shares,,3.75,29101303.06,0.92,True,0.20,True,0.26,True,2026-12-09
+SNDX,B,"Syndax Pharmaceuticals, Inc. - Common Stock",,9.43,41933034.74,0.21,True,0.12,False,0.07,False,2026-12-09
+SOUN,B,"SoundHound AI, Inc. - Class A Common Stock",,2.85,64039594.89,0.20,True,0.13,False,0.09,False,2026-12-09
+SPAI,B,Safe Pro Group Inc. - Common Stock,,2.17,2038382.22,0.27,True,0.18,False,0.08,False,2026-12-09
+SPCE,B,"Virgin Galactic Holdings, Inc. Common Stock",,1.21,16358749.83,0.26,True,0.10,False,0.10,False,2026-12-09
+SPIR,B,"Spire Global, Inc. Class A Common Stock",,6.96,4858020.83,0.29,True,0.19,False,0.10,False,2026-12-09
+SPRC,B,SciSparc Ltd. - Ordinary Shares,,0.81,1240176.84,0.27,True,0.20,True,0.11,False,2026-12-09
+SPRY,B,"ARS Pharmaceuticals, Inc. - Common Stock",,3.86,7635034.15,0.27,True,0.11,False,0.10,False,2026-12-09
+SRTS,B,"Sensus Healthcare, Inc. - Common Stock",,2.07,1408564.82,0.29,True,0.06,False,0.06,False,2026-12-09
+STAK,B,STAK Inc. - Class A Ordinary Shares,,1.17,14279642.33,3.00,True,0.54,True,0.30,True,2026-12-09
+STDN,B,"Standard Nuclear, Inc. Class A Common Stock",,6.92,3796832.84,0.24,True,0.14,False,0.09,False,2026-12-09
+STEM,B,"Stem, Inc. Class A Common Stock",,0.91,1280928.26,1.67,True,0.41,True,0.29,True,2026-12-09
+STFS,B,Star Fashion Culture Holdings Limited - Class A Ordinary Shares,,5.89,3377821.07,0.23,True,0.02,False,0.09,False,2026-12-09
+STIM,B,"Neuronetics, Inc. - Common Stock",,1.60,4894534.17,0.28,True,0.08,False,0.11,False,2026-12-09
+STRO,B,"Sutro Biopharma, Inc. - Common Stock",,9.39,2934542.11,0.35,True,0.19,False,0.13,False,2026-12-09
+SUJA,B,"Suja Life, Inc. - Class A Common Stock",,6.31,1629737.62,0.27,True,0.13,False,0.19,False,2026-12-09
+SUPX,B,SuperX AI Technology Limited - Ordinary Shares,,3.31,2474122.14,0.37,True,0.14,False,0.07,False,2026-12-09
+SVIA,B,"Silvia, Inc. - Common Stock",,1.70,2121416.94,0.35,True,0.04,False,0.10,False,2026-12-09
+SVRA,B,"Savara, Inc. - Common Stock",,3.94,20152122.64,0.24,True,0.16,False,0.07,False,2026-12-09
+SWBI,B,"Smith & Wesson Brands, Inc. - Common Stock",,15.81,13308843.03,0.23,True,0.04,False,0.07,False,2026-12-09
+SWMR,B,"Swarmer, Inc - common stock",,6.50,4303449.78,0.45,True,0.22,True,0.11,False,2026-12-09
+SXTP,B,"60 Degrees Pharmaceuticals, Inc. - Common Stock",,3.63,1078624.61,0.42,True,0.03,False,0.12,False,2026-12-09
+TARA,B,"Protara Therapeutics, Inc.  - Common Stock",,2.76,2993819.58,0.26,True,0.17,False,0.10,False,2026-12-09
+TCX,B,Tucows Inc. - Common Stock,,15.09,1216333.41,0.22,True,0.00,False,0.05,False,2026-12-09
+TDIC,B,Dreamland Limited - Class A Ordinary Shares,,1.58,2405798.41,0.50,True,0.23,True,0.15,False,2026-12-09
+TDUP,B,ThredUp Inc. - Class A Common Stock,,1.34,3271501.45,0.38,True,0.07,False,0.16,False,2026-12-09
+TE,B,T1 Energy Inc. Common Stock,,1.18,45893054.03,0.41,True,0.21,True,0.09,False,2026-12-09
+TENX,B,"Tenax Therapeutics, Inc. - Common Stock",,1.16,1880691.35,0.25,True,0.17,False,0.08,False,2026-12-09
+TGL,B,Treasure Global Inc. - Common Stock,,4.03,1808277.53,0.84,True,0.34,True,0.22,True,2026-12-04
+TLYS,B,"Tilly's, Inc. Common Stock",,2.74,1087846.36,0.29,True,0.06,False,0.07,False,2026-12-09
+TMC,B,TMC the metals company Inc. - Common Stock,,2.17,12377106.79,0.22,True,0.12,False,0.07,False,2026-12-09
+TMQ,B,Trilogy Metals Inc. Common Stock,,1.42,3346344.54,0.30,True,0.15,False,0.06,False,2026-12-09
+TNXP,B,Tonix Pharmaceuticals Holding Corp. - Common Stock,,2.94,3601713.41,0.35,True,0.11,False,0.10,False,2026-12-09
+TOYO,B,"TOYO Co., Ltd - Ordinary Shares",,3.20,2626086.98,0.20,True,0.10,False,0.09,False,2026-12-09
+TPC,B,Tutor Perini Corporation Common Stock,,15.33,25708390.02,5.72,True,0.85,True,5.52,True,2026-12-09
+TRDA,B,"Entrada Therapeutics, Inc. - Common Stock",,5.21,2714881.13,0.45,True,0.18,False,0.17,False,2026-12-09
+TROO,B,"TROOPS, Inc.  - Ordinary Shares",,1.99,1321757.90,0.76,True,0.28,True,0.28,True,2026-12-09
+TROX,B,Tronox Holdings plc Ordinary Shares (UK),,2.03,10588557.70,0.28,True,0.14,False,0.09,False,2026-12-09
+TRXB,B,"TRex Bio, Inc. - Common stock",,19.85,1800819.54,0.31,True,0.15,False,0.11,False,2026-12-09
+TSHA,B,"Taysha Gene Therapies, Inc. - Common Stock",,3.98,13091886.22,0.20,True,0.09,False,0.09,False,2026-12-09
+TSSI,B,"TSS, Inc. - Common Stock",,4.81,4856621.75,0.23,True,0.12,False,0.12,False,2026-12-09
+TTEC,B,"TTEC Holdings, Inc. - Common Stock",,3.85,4383532.76,0.24,True,0.08,False,0.11,False,2026-12-09
+TTGT,B,"TechTarget, Inc. - Common Stock",,1.66,1641591.45,0.22,True,0.03,False,0.05,False,2026-12-09
+UAMY,B,United States Antimony Corporation Common Stock,,2.30,15431786.31,0.36,True,0.11,False,0.09,False,2026-12-09
+UMAC,B,"Unusual Machines, Inc. Common Stock",,11.28,37773748.10,0.43,True,0.19,False,0.17,False,2026-12-09
+UPB,B,"Upstream Bio, Inc. - Common Stock",,1.77,2910410.47,0.26,True,0.02,False,0.09,False,2026-12-09
+UROY,B,Uranium Royalty Corp. - Common Stock,,2.22,8615195.13,0.25,True,0.15,False,0.12,False,2026-12-09
+USAR,B,"USA Rare Earth, Inc. - Common Stock",,7.07,139368091.49,0.33,True,0.12,False,0.11,False,2026-12-09
+USAS,B,"Americas Gold and Silver Corporation Common Shares, no par value",,2.15,14557911.27,0.22,True,0.05,False,0.05,False,2026-12-09
+USDE,B,StablecoinX Inc. - Class A Common Stock,,4.88,5705121.22,0.46,True,0.17,False,0.17,False,2026-12-09
+USNA,B,"USANA Health Sciences, Inc. Common Stock",,17.36,4383921.58,0.69,True,0.35,True,0.14,False,2026-12-09
+UUUU,B,Energy Fuels Inc Ordinary Shares (Canada),,5.67,59666742.46,0.22,True,0.11,False,0.07,False,2026-12-09
+UWMC,B,UWM Holdings Corporation Class A Common Stock,,1.05,13691628.43,0.26,True,0.12,False,0.06,False,2026-12-09
+VCIG,B,VCI Global Limited - Ordinary Share,,2.04,2700994.96,1.17,True,0.35,True,0.25,True,2026-12-09
+VEEA,B,Veea Inc. - Common Stock,,3.69,5236943.08,2.63,True,0.37,True,0.49,True,2026-12-09
+VELO,B,"Velo3D, Inc. - Common stock",,3.10,7355991.99,0.45,True,0.13,False,0.17,False,2026-12-09
+VGAS,B,"Verde Clean Fuels, Inc. - Class A Common Stock",,1.47,12725929.56,1.03,True,0.48,True,0.29,True,2026-12-09
+VIVK,B,"Vivakor, Inc. - Common Stock",,0.93,6828083.13,0.67,True,0.28,True,0.13,False,2026-12-09
+VIVO,B,VivoPower PLC - Class A Ordinary Shares,,1.84,1066908.52,0.34,True,0.13,False,0.09,False,2026-12-09
+VNCE,B,Vince Holding Corp. - Common Stock,,8.51,3028104.02,0.50,True,0.23,True,0.10,False,2026-12-09
+VNET,B,"VNET Group, Inc. - American Depositary Shares",,2.12,19752258.90,0.23,True,0.08,False,0.07,False,2026-12-09
+VOGX,B,Vogenx Inc - Common Stock,,11.25,1686541.68,0.40,True,0.24,True,0.09,False,2026-12-09
+VRA,B,"Vera Bradley, Inc. - Common Stock",,5.29,3326240.49,0.21,True,0.03,False,0.11,False,2026-12-09
+VSA,B,VisionSys AI Inc. - American Depositary Shares,,1.64,2445684.38,0.24,True,0.14,False,0.09,False,2026-12-09
+VSTM,B,"Verastem, Inc. - Common Stock",,7.93,25546437.96,0.29,True,0.14,False,0.11,False,2026-12-09
+VUZI,B,Vuzix Corporation  - Common Stock,,1.17,2162833.80,0.32,True,0.18,False,0.10,False,2026-12-09
+VWAV,B,"VisionWave Holdings, Inc. - Common Stock",,1.17,3565079.30,1.07,True,0.49,True,0.25,True,2026-12-09
+VYGR,B,"Voyager Therapeutics, Inc. - Common Stock",,1.72,1511562.13,0.32,True,0.07,False,0.11,False,2026-12-09
+WATT,B,Energous Corporation - Common Stock,,7.19,1339794.66,0.42,True,0.23,True,0.12,False,2026-12-09
+WCT,B,Wellchange Holdings Company Limited - Class A Ordinary shares,,3.15,3238953.37,0.25,True,0.00,False,0.09,False,2026-12-09
+WKHS,B,"Workhorse Group, Inc. - Common Stock",,2.63,1603011.01,0.43,True,0.24,True,0.14,False,2026-12-09
+WOLF,B,"Wolfspeed, Inc. Common Stock New",,19.60,63505032.08,0.27,True,0.11,False,0.07,False,2026-12-09
+WOOF,B,"Petco Health and Wellness Company, Inc. - Class A Common Stock",,1.80,10803664.97,0.46,True,0.27,True,0.24,True,2026-12-09
+WQEY,B,WISeQey Corp - Ordinary Shares,,8.32,1084352.10,0.65,True,0.24,True,0.15,False,2026-12-09
+WULF,B,TeraWulf Inc. - Common Stock,,11.19,591173113.81,0.36,True,0.13,False,0.14,False,2026-12-09
+WVE,B,"Wave Life Sciences, Inc. - Common Stock",,2.89,9899442.78,0.33,True,0.14,False,0.08,False,2026-12-09
+WW,B,"WW International, Inc.  - Common Stock",,8.02,3559258.41,0.29,True,0.10,False,0.11,False,2026-12-09
+WYFI,B,"WhiteFiber, Inc. - Ordinary Shares",,8.80,18594815.68,0.33,True,0.21,True,0.10,False,2026-12-09
+XE,B,"X-Energy, Inc. - Class A Common Stock",,7.88,63324948.33,0.43,True,0.16,False,0.13,False,2026-12-09
+XFOR,B,"X4 Pharmaceuticals, Inc. - Common Stock",,2.82,2513633.84,0.27,True,0.10,False,0.07,False,2026-12-09
+XGN,B,Exagen Inc. - Common Stock,,4.32,3431873.18,0.29,True,0.10,False,0.09,False,2026-12-09
+XHG,B,XChange TEC.INC - American Depositary Shares,,7.92,11555278.60,2.37,True,1.33,True,1.47,True,2026-12-09
+XHLD,B,"TEN Holdings, Inc. - Common Stock",,0.83,2490894.39,0.36,True,0.09,False,0.19,False,2026-12-09
+XLAB,B,Exascale Labs Holdings Inc. - Class A Common Stock,,1.92,7761274.72,0.35,True,0.07,False,0.07,False,2026-12-09
+XNDU,B,Xanadu Quantum Technologies Limited - Class B Subordinate Voting Shares,,2.42,15215170.10,0.43,True,0.19,False,0.12,False,2026-12-09
+XRPN,B,Evernorth Holdings Inc. - Class A Ordinary Shares,,6.92,3700637.26,0.27,True,0.14,False,0.08,False,2026-12-09
+XRX,B,Xerox Holdings Corporation - Common Stock,,0.81,12073543.16,0.30,True,0.26,True,0.14,False,2026-12-09
+XTND,B,"Xtend AI Robotics, Inc. Common Stock",,2.85,4822979.17,0.92,True,0.56,True,0.33,True,2026-12-09
+XXI,B,"Twenty One Capital, Inc. Class A Common Stock",,3.79,6946360.62,0.24,True,0.02,False,0.09,False,2026-12-09
+YARW,B,"Yarrow Bioscience, Inc. - Common Stock",,16.30,2932672.22,0.21,True,0.02,False,0.09,False,2026-12-09
+YEXT,B,"Yext, Inc. Common Stock",,7.82,5734530.44,0.31,True,0.05,False,0.14,False,2026-12-09
+YMAT,B,"J-Star Holding Co., Ltd. - Class A Ordinary Shares",,3.36,3409021.11,2.37,True,0.14,False,0.19,False,2026-12-09
+YMT,B,Yimutian Inc. - American Depositary Shares; each representing 25 Class A ordinary shares,,1.25,1373626.92,0.31,True,0.09,False,0.07,False,2026-12-09
+YSS,B,York Space Systems Inc. Common Stock,,3.73,10001736.15,0.43,True,0.23,True,0.14,False,2026-12-09
+ZNTL,B,"Zentalis Pharmaceuticals, Inc. - common stock",,1.49,2245982.50,0.38,True,0.14,False,0.11,False,2026-12-09
+ZUMZ,B,Zumiez Inc. - Common Stock,,11.51,3431777.16,0.27,True,0.13,False,0.11,False,2026-12-09
+ZURA,B,Zura Bio Limited - Class A Ordinary shares,,0.93,8781328.15,0.21,True,0.09,False,0.05,False,2026-12-09
